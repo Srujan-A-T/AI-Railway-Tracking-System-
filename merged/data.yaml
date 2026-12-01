@@ -1,0 +1,8 @@
+names:
+  0: animal
+  1: person
+  2: vehicle
+  3: debris
+path: C:\Users\Srujan A T\OneDrive\Desktop\railway-ai\merged
+train: images/train
+val: images/valid
